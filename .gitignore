@@ -1,0 +1,10 @@
+# Secrets - never commit
+.env
+xero_tokens.json
+
+# Generated at runtime
+sync_state.db
+*.csv
+venv/
+__pycache__/
+*.pyc
